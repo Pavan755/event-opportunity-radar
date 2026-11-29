@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:50:17.975Z",
+  "generated_at": "2026-11-29T10:53:27.078Z",
   "agent": "event-agent-lite",
   "version": "1.1.0",
   "total_sources": 10,
@@ -33,7 +33,7 @@
         "community",
         "technology"
       ],
-      "discovered_at": "2026-11-28T21:50:11.346Z",
+      "discovered_at": "2026-11-29T10:53:19.627Z",
       "status": "needs_manual_verification",
       "evidence_note": "Official source found; action links were not confirmed enough for a real application path yet."
     },
@@ -72,7 +72,7 @@
         "open_source",
         "community"
       ],
-      "discovered_at": "2026-11-28T21:50:11.810Z",
+      "discovered_at": "2026-11-29T10:53:20.141Z",
       "status": "verified_candidate",
       "evidence_note": "Verified candidate: an official apply/register link, contact route, or organizer outreach path was detected on the source page."
     },
@@ -101,7 +101,7 @@
         "volunteer",
         "technology"
       ],
-      "discovered_at": "2026-11-28T21:50:12.380Z",
+      "discovered_at": "2026-11-29T10:53:20.680Z",
       "status": "error",
       "evidence_note": "Could not retrieve source page; no verified application or contact link available yet."
     },
@@ -141,7 +141,7 @@
         "ai_ml",
         "community"
       ],
-      "discovered_at": "2026-11-28T21:50:12.825Z",
+      "discovered_at": "2026-11-29T10:53:21.053Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -179,7 +179,7 @@
         "project",
         "dashboard"
       ],
-      "discovered_at": "2026-11-28T21:50:13.666Z",
+      "discovered_at": "2026-11-29T10:53:21.860Z",
       "status": "verified_candidate",
       "evidence_note": "Verified candidate: an official apply/register link, contact route, or organizer outreach path was detected on the source page."
     },
@@ -215,7 +215,7 @@
         "community",
         "builder"
       ],
-      "discovered_at": "2026-11-28T21:50:14.721Z",
+      "discovered_at": "2026-11-29T10:53:23.888Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -257,7 +257,7 @@
         "google",
         "technology"
       ],
-      "discovered_at": "2026-11-28T21:50:15.233Z",
+      "discovered_at": "2026-11-29T10:53:24.567Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -286,7 +286,7 @@
         "professional",
         "community"
       ],
-      "discovered_at": "2026-11-28T21:50:15.485Z",
+      "discovered_at": "2026-11-29T10:53:24.739Z",
       "status": "error",
       "evidence_note": "Could not retrieve source page; no verified application or contact link available yet."
     },
@@ -294,9 +294,9 @@
       "id": "indiafoss",
       "source_id": "indiafoss",
       "name": "IndiaFOSS",
-      "title": "TOTO 4D: Link COLOKSGP Agen Toto Resmi Betting Situs Togel Singapore & Hongkong Angka Jitu",
+      "title": "TOTO 4D: Link COLOKSGP Agen Toto Resmi Taruhan Situs Togel Hongkong & Singapore angka Jitu",
       "official_url": "https://indiafoss.net/",
-      "apply_url": "https://angkajitu.pics/lite/register.php",
+      "apply_url": null,
       "contact_url": null,
       "contact_email": null,
       "linkedin_url": null,
@@ -318,7 +318,7 @@
         "community",
         "technology"
       ],
-      "discovered_at": "2026-11-28T21:50:17.880Z",
+      "discovered_at": "2026-11-29T10:53:27.013Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -347,7 +347,7 @@
         "event",
         "community"
       ],
-      "discovered_at": "2026-11-28T21:50:17.975Z",
+      "discovered_at": "2026-11-29T10:53:27.078Z",
       "status": "error",
       "evidence_note": "Could not retrieve source page; no verified application or contact link available yet."
     }
