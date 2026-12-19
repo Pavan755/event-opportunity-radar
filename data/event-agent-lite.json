@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:25:20.744Z",
+  "generated_at": "2026-12-19T18:41:50.221Z",
   "agent": "event-agent-lite",
   "version": "1.1.0",
   "total_sources": 10,
@@ -33,7 +33,7 @@
         "community",
         "technology"
       ],
-      "discovered_at": "2026-12-19T08:25:06.005Z",
+      "discovered_at": "2026-12-19T18:41:29.496Z",
       "status": "needs_manual_verification",
       "evidence_note": "Official source found; action links were not confirmed enough for a real application path yet."
     },
@@ -41,22 +41,12 @@
       "id": "opensource-india",
       "source_id": "opensource-india",
       "name": "Open Source India",
-      "title": "Open Source India | India&#039;s #1 Open Source Event",
       "official_url": "https://www.opensourceindia.in/",
-      "apply_url": "https://register.opensourceindia.in/",
-      "contact_url": "https://discord.gg/W3a68xcvRv",
-      "contact_email": "info@opensourceindia.in",
-      "linkedin_url": null,
-      "social_links": [
-        "https://whatsapp.com/channel/0029VaAa34XFXUuZ3QGNTF3X",
-        "https://discord.gg/W3a68xcvRv"
-      ],
+      "apply_url": null,
+      "contact_url": null,
+      "contact_email": null,
       "organizer_name": "Open Source India",
-      "contact_links": [
-        "https://discord.gg/W3a68xcvRv",
-        "https://www.opensourceindia.in/contact-us",
-        "https://www.opensourceindia.in/contact-us/"
-      ],
+      "contact_links": [],
       "deadline_text": null,
       "url": "https://www.opensourceindia.in/",
       "source_class": "official",
@@ -65,16 +55,16 @@
       "event_end_date": null,
       "application_deadline": null,
       "date_status": "unknown",
-      "verification_status": "verified_candidate",
-      "summary": "Asia&#039;s leading open-source conference for developers, DevOps teams, AI engineers, founders, architects and technology leaders.",
+      "verification_status": "error",
+      "summary": "Fetch failed: fetch failed",
       "categories": [
         "conference",
         "open_source",
         "community"
       ],
-      "discovered_at": "2026-12-19T08:25:06.338Z",
-      "status": "verified_candidate",
-      "evidence_note": "Verified candidate: an official apply/register link, contact route, or organizer outreach path was detected on the source page."
+      "discovered_at": "2026-12-19T18:41:39.819Z",
+      "status": "error",
+      "evidence_note": "Could not retrieve source page; no verified application or contact link available yet."
     },
     {
       "id": "swecha-events",
@@ -101,7 +91,7 @@
         "volunteer",
         "technology"
       ],
-      "discovered_at": "2026-12-19T08:25:06.992Z",
+      "discovered_at": "2026-12-19T18:41:40.488Z",
       "status": "error",
       "evidence_note": "Could not retrieve source page; no verified application or contact link available yet."
     },
@@ -141,7 +131,7 @@
         "ai_ml",
         "community"
       ],
-      "discovered_at": "2026-12-19T08:25:07.407Z",
+      "discovered_at": "2026-12-19T18:41:40.840Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -179,7 +169,7 @@
         "project",
         "dashboard"
       ],
-      "discovered_at": "2026-12-19T08:25:08.035Z",
+      "discovered_at": "2026-12-19T18:41:41.622Z",
       "status": "verified_candidate",
       "evidence_note": "Verified candidate: an official apply/register link, contact route, or organizer outreach path was detected on the source page."
     },
@@ -215,7 +205,7 @@
         "community",
         "builder"
       ],
-      "discovered_at": "2026-12-19T08:25:10.001Z",
+      "discovered_at": "2026-12-19T18:41:43.339Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -257,7 +247,7 @@
         "google",
         "technology"
       ],
-      "discovered_at": "2026-12-19T08:25:18.452Z",
+      "discovered_at": "2026-12-19T18:41:47.854Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -294,7 +284,7 @@
         "professional",
         "community"
       ],
-      "discovered_at": "2026-12-19T08:25:18.779Z",
+      "discovered_at": "2026-12-19T18:41:48.118Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -326,7 +316,7 @@
         "community",
         "technology"
       ],
-      "discovered_at": "2026-12-19T08:25:20.681Z",
+      "discovered_at": "2026-12-19T18:41:50.166Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -334,12 +324,22 @@
       "id": "x-community-posts",
       "source_id": "x-community-posts",
       "name": "Public Community Posts",
+      "title": "X",
       "official_url": "https://x.com/explore",
       "apply_url": null,
-      "contact_url": null,
+      "contact_url": "https://support.x.com/articles/20170514",
       "contact_email": null,
+      "linkedin_url": null,
+      "social_links": [
+        "https://x.com/tos",
+        "https://x.com/privacy",
+        "https://support.x.com/articles/20170514",
+        "https://legal.x.com/imprint.html"
+      ],
       "organizer_name": "Public Community Posts",
-      "contact_links": [],
+      "contact_links": [
+        "https://support.x.com/articles/20170514"
+      ],
       "deadline_text": null,
       "url": "https://x.com/explore",
       "source_class": "social",
@@ -348,16 +348,16 @@
       "event_end_date": null,
       "application_deadline": null,
       "date_status": "unknown",
-      "verification_status": "error",
-      "summary": "Fetch failed: HTTP 403 for https://x.com/explore",
+      "verification_status": "needs_corroboration",
+      "summary": "Public opportunity source discovered by Event Agent Lite.",
       "categories": [
         "social",
         "event",
         "community"
       ],
-      "discovered_at": "2026-12-19T08:25:20.744Z",
-      "status": "error",
-      "evidence_note": "Could not retrieve source page; no verified application or contact link available yet."
+      "discovered_at": "2026-12-19T18:41:50.221Z",
+      "status": "needs_corroboration",
+      "evidence_note": "Social or community source detected; action links require manual verification before use."
     }
   ]
 }
