@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:41:50.221Z",
+  "generated_at": "2026-12-20T08:40:15.347Z",
   "agent": "event-agent-lite",
   "version": "1.1.0",
   "total_sources": 10,
@@ -33,7 +33,7 @@
         "community",
         "technology"
       ],
-      "discovered_at": "2026-12-19T18:41:29.496Z",
+      "discovered_at": "2026-12-20T08:40:05.154Z",
       "status": "needs_manual_verification",
       "evidence_note": "Official source found; action links were not confirmed enough for a real application path yet."
     },
@@ -41,12 +41,22 @@
       "id": "opensource-india",
       "source_id": "opensource-india",
       "name": "Open Source India",
+      "title": "Open Source India | India&#039;s #1 Open Source Event",
       "official_url": "https://www.opensourceindia.in/",
-      "apply_url": null,
-      "contact_url": null,
-      "contact_email": null,
+      "apply_url": "https://register.opensourceindia.in/",
+      "contact_url": "https://discord.gg/W3a68xcvRv",
+      "contact_email": "info@opensourceindia.in",
+      "linkedin_url": null,
+      "social_links": [
+        "https://whatsapp.com/channel/0029VaAa34XFXUuZ3QGNTF3X",
+        "https://discord.gg/W3a68xcvRv"
+      ],
       "organizer_name": "Open Source India",
-      "contact_links": [],
+      "contact_links": [
+        "https://discord.gg/W3a68xcvRv",
+        "https://www.opensourceindia.in/contact-us",
+        "https://www.opensourceindia.in/contact-us/"
+      ],
       "deadline_text": null,
       "url": "https://www.opensourceindia.in/",
       "source_class": "official",
@@ -55,16 +65,16 @@
       "event_end_date": null,
       "application_deadline": null,
       "date_status": "unknown",
-      "verification_status": "error",
-      "summary": "Fetch failed: fetch failed",
+      "verification_status": "verified_candidate",
+      "summary": "Asia&#039;s leading open-source conference for developers, DevOps teams, AI engineers, founders, architects and technology leaders.",
       "categories": [
         "conference",
         "open_source",
         "community"
       ],
-      "discovered_at": "2026-12-19T18:41:39.819Z",
-      "status": "error",
-      "evidence_note": "Could not retrieve source page; no verified application or contact link available yet."
+      "discovered_at": "2026-12-20T08:40:05.435Z",
+      "status": "verified_candidate",
+      "evidence_note": "Verified candidate: an official apply/register link, contact route, or organizer outreach path was detected on the source page."
     },
     {
       "id": "swecha-events",
@@ -91,7 +101,7 @@
         "volunteer",
         "technology"
       ],
-      "discovered_at": "2026-12-19T18:41:40.488Z",
+      "discovered_at": "2026-12-20T08:40:06.065Z",
       "status": "error",
       "evidence_note": "Could not retrieve source page; no verified application or contact link available yet."
     },
@@ -131,7 +141,7 @@
         "ai_ml",
         "community"
       ],
-      "discovered_at": "2026-12-19T18:41:40.840Z",
+      "discovered_at": "2026-12-20T08:40:06.427Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -169,7 +179,7 @@
         "project",
         "dashboard"
       ],
-      "discovered_at": "2026-12-19T18:41:41.622Z",
+      "discovered_at": "2026-12-20T08:40:07.110Z",
       "status": "verified_candidate",
       "evidence_note": "Verified candidate: an official apply/register link, contact route, or organizer outreach path was detected on the source page."
     },
@@ -205,7 +215,7 @@
         "community",
         "builder"
       ],
-      "discovered_at": "2026-12-19T18:41:43.339Z",
+      "discovered_at": "2026-12-20T08:40:08.858Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -247,7 +257,7 @@
         "google",
         "technology"
       ],
-      "discovered_at": "2026-12-19T18:41:47.854Z",
+      "discovered_at": "2026-12-20T08:40:13.810Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -284,7 +294,7 @@
         "professional",
         "community"
       ],
-      "discovered_at": "2026-12-19T18:41:48.118Z",
+      "discovered_at": "2026-12-20T08:40:14.107Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -292,14 +302,14 @@
       "id": "indiafoss",
       "source_id": "indiafoss",
       "name": "IndiaFOSS",
-      "title": "Karya Asli, Bukan Template Curian | ColokSGP",
+      "title": "Check out coloksgp_official (@coloksgp_official) on Linkme",
       "official_url": "https://indiafoss.net/",
       "apply_url": null,
       "contact_url": null,
-      "contact_email": null,
+      "contact_email": "Your@email.com",
       "linkedin_url": null,
       "social_links": [],
-      "organizer_name": "IndiaFOSS",
+      "organizer_name": "Linkme",
       "contact_links": [],
       "deadline_text": null,
       "url": "https://indiafoss.net/",
@@ -310,13 +320,13 @@
       "application_deadline": null,
       "date_status": "unknown",
       "verification_status": "needs_corroboration",
-      "summary": "ColokSGP adalah halaman yang dibuat dengan orisinalitas. Bukan template, bukan hasil jiplakan. Untuk mereka yang menghargai karya nyata dan menolak pencurian desain.",
+      "summary": "Discover coloksgp_official on LinkMe: COLOKSGP LOGIN, COLOKSGP DAFTAR, COLOSKGP TOGEL",
       "categories": [
         "open_source",
         "community",
         "technology"
       ],
-      "discovered_at": "2026-12-19T18:41:50.166Z",
+      "discovered_at": "2026-12-20T08:40:15.284Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -355,7 +365,7 @@
         "event",
         "community"
       ],
-      "discovered_at": "2026-12-19T18:41:50.221Z",
+      "discovered_at": "2026-12-20T08:40:15.347Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     }
