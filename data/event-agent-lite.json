@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:40:15.347Z",
+  "generated_at": "2026-12-20T18:44:00.946Z",
   "agent": "event-agent-lite",
   "version": "1.1.0",
   "total_sources": 10,
@@ -33,7 +33,7 @@
         "community",
         "technology"
       ],
-      "discovered_at": "2026-12-20T08:40:05.154Z",
+      "discovered_at": "2026-12-20T18:43:50.682Z",
       "status": "needs_manual_verification",
       "evidence_note": "Official source found; action links were not confirmed enough for a real application path yet."
     },
@@ -72,7 +72,7 @@
         "open_source",
         "community"
       ],
-      "discovered_at": "2026-12-20T08:40:05.435Z",
+      "discovered_at": "2026-12-20T18:43:51.134Z",
       "status": "verified_candidate",
       "evidence_note": "Verified candidate: an official apply/register link, contact route, or organizer outreach path was detected on the source page."
     },
@@ -101,7 +101,7 @@
         "volunteer",
         "technology"
       ],
-      "discovered_at": "2026-12-20T08:40:06.065Z",
+      "discovered_at": "2026-12-20T18:43:51.713Z",
       "status": "error",
       "evidence_note": "Could not retrieve source page; no verified application or contact link available yet."
     },
@@ -141,7 +141,7 @@
         "ai_ml",
         "community"
       ],
-      "discovered_at": "2026-12-20T08:40:06.427Z",
+      "discovered_at": "2026-12-20T18:43:52.288Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -179,7 +179,7 @@
         "project",
         "dashboard"
       ],
-      "discovered_at": "2026-12-20T08:40:07.110Z",
+      "discovered_at": "2026-12-20T18:43:53.017Z",
       "status": "verified_candidate",
       "evidence_note": "Verified candidate: an official apply/register link, contact route, or organizer outreach path was detected on the source page."
     },
@@ -215,7 +215,7 @@
         "community",
         "builder"
       ],
-      "discovered_at": "2026-12-20T08:40:08.858Z",
+      "discovered_at": "2026-12-20T18:43:54.722Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -257,7 +257,7 @@
         "google",
         "technology"
       ],
-      "discovered_at": "2026-12-20T08:40:13.810Z",
+      "discovered_at": "2026-12-20T18:43:59.458Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -294,7 +294,7 @@
         "professional",
         "community"
       ],
-      "discovered_at": "2026-12-20T08:40:14.107Z",
+      "discovered_at": "2026-12-20T18:43:59.730Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -302,13 +302,15 @@
       "id": "indiafoss",
       "source_id": "indiafoss",
       "name": "IndiaFOSS",
-      "title": "Check out coloksgp_official (@coloksgp_official) on Linkme",
+      "title": "Check out COLOKSGP (@coloksgp_official) on Linkme",
       "official_url": "https://indiafoss.net/",
       "apply_url": null,
       "contact_url": null,
       "contact_email": "Your@email.com",
       "linkedin_url": null,
-      "social_links": [],
+      "social_links": [
+        "https://www.facebook.com/groups/2035951476950971"
+      ],
       "organizer_name": "Linkme",
       "contact_links": [],
       "deadline_text": null,
@@ -320,13 +322,13 @@
       "application_deadline": null,
       "date_status": "unknown",
       "verification_status": "needs_corroboration",
-      "summary": "Discover coloksgp_official on LinkMe: COLOKSGP LOGIN, COLOKSGP DAFTAR, COLOSKGP TOGEL",
+      "summary": "Discover COLOKSGP on LinkMe: COLOKSGP LOGIN, COLOKSGP DAFTAR, COLOSKGP TOGEL",
       "categories": [
         "open_source",
         "community",
         "technology"
       ],
-      "discovered_at": "2026-12-20T08:40:15.284Z",
+      "discovered_at": "2026-12-20T18:44:00.882Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -334,22 +336,12 @@
       "id": "x-community-posts",
       "source_id": "x-community-posts",
       "name": "Public Community Posts",
-      "title": "X",
       "official_url": "https://x.com/explore",
       "apply_url": null,
-      "contact_url": "https://support.x.com/articles/20170514",
+      "contact_url": null,
       "contact_email": null,
-      "linkedin_url": null,
-      "social_links": [
-        "https://x.com/tos",
-        "https://x.com/privacy",
-        "https://support.x.com/articles/20170514",
-        "https://legal.x.com/imprint.html"
-      ],
       "organizer_name": "Public Community Posts",
-      "contact_links": [
-        "https://support.x.com/articles/20170514"
-      ],
+      "contact_links": [],
       "deadline_text": null,
       "url": "https://x.com/explore",
       "source_class": "social",
@@ -358,16 +350,16 @@
       "event_end_date": null,
       "application_deadline": null,
       "date_status": "unknown",
-      "verification_status": "needs_corroboration",
-      "summary": "Public opportunity source discovered by Event Agent Lite.",
+      "verification_status": "error",
+      "summary": "Fetch failed: HTTP 403 for https://x.com/explore",
       "categories": [
         "social",
         "event",
         "community"
       ],
-      "discovered_at": "2026-12-20T08:40:15.347Z",
-      "status": "needs_corroboration",
-      "evidence_note": "Social or community source detected; action links require manual verification before use."
+      "discovered_at": "2026-12-20T18:44:00.946Z",
+      "status": "error",
+      "evidence_note": "Could not retrieve source page; no verified application or contact link available yet."
     }
   ]
 }
