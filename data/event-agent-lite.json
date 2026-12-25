@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:24:01.971Z",
+  "generated_at": "2026-12-25T20:02:06.073Z",
   "agent": "event-agent-lite",
   "version": "1.1.0",
   "total_sources": 10,
@@ -33,7 +33,7 @@
         "community",
         "technology"
       ],
-      "discovered_at": "2026-12-25T09:23:49.703Z",
+      "discovered_at": "2026-12-25T20:01:53.271Z",
       "status": "needs_manual_verification",
       "evidence_note": "Official source found; action links were not confirmed enough for a real application path yet."
     },
@@ -72,7 +72,7 @@
         "open_source",
         "community"
       ],
-      "discovered_at": "2026-12-25T09:23:50.159Z",
+      "discovered_at": "2026-12-25T20:01:53.941Z",
       "status": "verified_candidate",
       "evidence_note": "Verified candidate: an official apply/register link, contact route, or organizer outreach path was detected on the source page."
     },
@@ -101,7 +101,7 @@
         "volunteer",
         "technology"
       ],
-      "discovered_at": "2026-12-25T09:23:50.703Z",
+      "discovered_at": "2026-12-25T20:01:54.410Z",
       "status": "error",
       "evidence_note": "Could not retrieve source page; no verified application or contact link available yet."
     },
@@ -141,7 +141,7 @@
         "ai_ml",
         "community"
       ],
-      "discovered_at": "2026-12-25T09:23:53.066Z",
+      "discovered_at": "2026-12-25T20:01:54.741Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -179,7 +179,7 @@
         "project",
         "dashboard"
       ],
-      "discovered_at": "2026-12-25T09:23:53.671Z",
+      "discovered_at": "2026-12-25T20:01:55.478Z",
       "status": "verified_candidate",
       "evidence_note": "Verified candidate: an official apply/register link, contact route, or organizer outreach path was detected on the source page."
     },
@@ -215,7 +215,7 @@
         "community",
         "builder"
       ],
-      "discovered_at": "2026-12-25T09:23:55.403Z",
+      "discovered_at": "2026-12-25T20:01:57.503Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -257,7 +257,7 @@
         "google",
         "technology"
       ],
-      "discovered_at": "2026-12-25T09:24:00.320Z",
+      "discovered_at": "2026-12-25T20:02:04.551Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -294,7 +294,7 @@
         "professional",
         "community"
       ],
-      "discovered_at": "2026-12-25T09:24:00.645Z",
+      "discovered_at": "2026-12-25T20:02:04.791Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -328,7 +328,7 @@
         "community",
         "technology"
       ],
-      "discovered_at": "2026-12-25T09:24:01.868Z",
+      "discovered_at": "2026-12-25T20:02:06.049Z",
       "status": "needs_corroboration",
       "evidence_note": "Social or community source detected; action links require manual verification before use."
     },
@@ -357,7 +357,7 @@
         "event",
         "community"
       ],
-      "discovered_at": "2026-12-25T09:24:01.971Z",
+      "discovered_at": "2026-12-25T20:02:06.073Z",
       "status": "error",
       "evidence_note": "Could not retrieve source page; no verified application or contact link available yet."
     }
